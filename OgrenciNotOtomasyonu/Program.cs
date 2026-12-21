@@ -60,6 +60,7 @@ namespace OgrenciNotOtomasyonu
                 switch (secim)
                 {
                     case "1": OgrenciEkle(); break;          // NotIslemleri.cs
+                    case "2": OgrencileriListele(); break;   // Listeleme.cs
                     case "0": Console.WriteLine("Programdan çıkılıyor. İyi çalışmalar!"); break;
                     default: Console.WriteLine("Geçersiz seçim! Lütfen menüdeki numaralardan birini girin."); break;
                 }

@@ -48,6 +48,8 @@ namespace OgrenciNotOtomasyonu
                 Console.InputEncoding = Encoding.Unicode;            // Windows konsolunda klavyeden Türkçe harf girilebilsin
             CultureInfo.CurrentCulture = new CultureInfo("tr-TR");   // Türkçe alfabe sırası, İ/ı dönüşümü, 72,50 biçimi
 
+            OrnekVerileriYukle();   // Deneme için hazır öğrenciler (NotIslemleri.cs)
+
             string secim;           // Main metoduna ait yerel değişken
             do
             {
@@ -57,6 +59,7 @@ namespace OgrenciNotOtomasyonu
 
                 switch (secim)
                 {
+                    case "1": OgrenciEkle(); break;          // NotIslemleri.cs
                     case "0": Console.WriteLine("Programdan çıkılıyor. İyi çalışmalar!"); break;
                     default: Console.WriteLine("Geçersiz seçim! Lütfen menüdeki numaralardan birini girin."); break;
                 }

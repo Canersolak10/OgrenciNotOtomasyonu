@@ -63,6 +63,7 @@ namespace OgrenciNotOtomasyonu
                     case "2": OgrencileriListele(); break;   // Listeleme.cs
                     case "3": OgrenciAra(); break;
                     case "4": SiraliListele(); break;
+                    case "5": SinifAnalizi(); break;
                     case "0": Console.WriteLine("Programdan çıkılıyor. İyi çalışmalar!"); break;
                     default: Console.WriteLine("Geçersiz seçim! Lütfen menüdeki numaralardan birini girin."); break;
                 }
